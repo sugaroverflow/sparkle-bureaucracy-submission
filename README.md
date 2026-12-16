@@ -59,3 +59,18 @@ Pushes to `main` auto-deploy via the Vercel GitHub integration (project
 `sb-prototype-submission`, team `sugaroverflow`; Neon database via the
 Marketplace integration sets `DATABASE_URL`). `vercel deploy --prod --yes`
 also works from the working tree; `vercel dev` runs the full stack locally.
+
+## Graduation presentation
+
+The browser-native graduation deck lives at `/presentation/` and is served
+from `public/presentation/`. It is deliberately dependency-free, imports the
+submission stylesheet, and reuses its permit/visa components and photo archive.
+
+- Arrow keys, space, Page Up/Page Down, Home and End navigate the deck.
+- `F` enters fullscreen and `?` shows the keyboard reference.
+- `P` opens a separate presenter window. The two windows stay synchronized via
+  `BroadcastChannel`; presenter view contains the current and next slide plus
+  the complete script.
+- Printing the route produces one 16:9 slide per page.
+- `prototype-qr.svg` is a local QR asset pointing to
+  `https://sparkle-bureaucracy-submission.vercel.app/`.
